@@ -344,6 +344,27 @@ footer a{
     font-weight:bold;
 }
 
+.btn6 {
+    display: inline-block;
+    padding: 0;
+    margin: 5px;
+    border-radius: 5px;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.btn6 img {
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.btn6:hover img {
+    transform: scale(1.05);
+}
+
 .menu-toggle{
     display:none;
 }
