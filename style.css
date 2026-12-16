@@ -369,6 +369,21 @@ footer a{
     display:none;
 }
 
+.schedule-image {
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.schedule-image img {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    border-radius: 8px;
+}
+
 /* =========================
    MOBILE NAVIGATION
    ========================= */
