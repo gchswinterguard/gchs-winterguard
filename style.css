@@ -384,6 +384,22 @@ footer a{
     border-radius: 8px;
 }
 
+.show-reveal-video {
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.show-reveal-video video {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    border-radius: 8px;
+    background: #000;
+}
+
 /* =========================
    MOBILE NAVIGATION
    ========================= */
